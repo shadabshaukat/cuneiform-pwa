@@ -1,0 +1,13 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" rx="120" fill="#d7b999" />
+  <rect x="80" y="80" width="352" height="352" rx="80" fill="#c49b73" />
+  <g fill="#4c2f15">
+    <path d="M140 190l90-40-20 60-80 30z" />
+    <path d="M250 150l120 50-30 50-110-40z" />
+    <path d="M160 280l120-40 20 60-130 40z" />
+    <path d="M260 300l90 40-20 50-90-30z" />
+  </g>
+  <text x="256" y="430" font-size="42" text-anchor="middle" fill="#4c2f15" font-family="sans-serif">
+    𒀀𒆠
+  </text>
+</svg>
